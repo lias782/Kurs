@@ -1,0 +1,206 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Startklar – Gründen unter 18</title>
+<meta name="claude:search" content="Deutschsprachige Lernplattform zum Gründen eines Gewerbes unter 18. Man durchläuft sechs Module mit Quiz, verfolgt den Fortschritt und pflegt Checklisten, Businessplan und Notizen. Helles, minimalistisches Design.">
+<style>
+:root{--bg:#F7F8FA;--card:#fff;--fg:#171717;--mut:#777;--line:#EAEAEA;--ac:#D8DDE5;--r:16px;--sh:0 1px 2px rgba(23,23,23,.04),0 6px 20px rgba(23,23,23,.04);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);background:var(--bg)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Inter,-apple-system,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}main{max-width:680px;margin:auto;padding:40px 20px 120px}
+h1{font-size:clamp(30px,4.5vw,38px);line-height:1.15;letter-spacing:-.025em;margin:0 0 12px}h2{font-size:22px;letter-spacing:-.015em;margin:40px 0 16px}h3{font-size:16px}p{margin:0 0 16px}.mut,small{color:var(--mut);font-size:14px}
+.card,.row,details,.plan,.co form,.co aside{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.card,.row,details{display:block;padding:24px;margin:16px 0;text-decoration:none}details{padding:18px 24px;margin:8px 0}summary{cursor:pointer;font-weight:600}details p{margin:12px 0 0}
+.row,.plan{transition:border-color .2s,box-shadow .2s}.row:hover,.plan:hover{border-color:var(--ac);box-shadow:0 10px 28px rgba(23,23,23,.07)}
+.flex{display:flex;justify-content:space-between;gap:12px;align-items:center}.big{font-size:56px;font-weight:700;letter-spacing:-.04em;line-height:1.1}
+.bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin:12px 0}.bar i{display:block;height:100%;background:var(--fg)}
+.btn,button{display:block;width:100%;min-height:48px;text-align:center;text-decoration:none;font:inherit;font-weight:600;background:#171717;color:#fff;border:1px solid #171717;border-radius:12px;padding:11px 20px;margin:12px 0;cursor:pointer;transition:background .2s,border-color .2s}
+.btn:hover,button:hover{background:#333}button:disabled{opacity:.5;cursor:wait}
+button.q,.btn.sec,button.sec{background:var(--card);color:var(--fg);border-color:var(--line);font-weight:500}button.q:hover,.btn.sec:hover,button.sec:hover{background:var(--bg);border-color:var(--ac)}
+button.ok{border:2px solid var(--fg);font-weight:600}button.no{text-decoration:line-through;color:var(--mut)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+textarea,.co input:not([type=checkbox]){width:100%;font:inherit;background:var(--card);color:var(--fg);border:1px solid var(--ac);border-radius:12px;padding:12px 14px;margin:6px 0 12px}
+label{display:flex;gap:12px;align-items:flex-start;padding:8px 0}label.col{display:block;font-weight:500}input[type=checkbox]{width:20px;height:20px;margin-top:3px;accent-color:#171717;flex:none}
+.video,#video{aspect-ratio:16/9;background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden}.video{display:grid;place-items:center;color:var(--mut);margin-bottom:24px}
+nav{position:fixed;z-index:2;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
+nav a{flex:1;text-align:center;text-decoration:none;font-size:11px;color:var(--mut);padding:6px 2px;border-radius:10px}nav a span{display:block;font-size:18px}nav a:hover{color:var(--fg)}nav a[aria-current]{color:var(--fg);background:var(--bg);font-weight:600}
+@media(min-width:900px){nav{top:0;bottom:auto;align-items:center;gap:8px;border:0;border-bottom:1px solid var(--line);padding:12px max(20px,calc(50% - 480px))}nav:before{content:"Startklar";font-weight:700;font-size:17px;margin-right:auto}nav a{flex:0;white-space:nowrap;font-size:14px;padding:6px 12px}nav a span{display:inline;margin-right:6px;font-size:14px}main{padding-top:110px}}
+header{display:none}body.pub nav{display:none}body.pub main{max-width:1000px;padding:32px 20px 48px}
+body.pub header{display:flex;gap:20px;align-items:center;background:var(--card);border-bottom:1px solid var(--line);padding:18px max(20px,calc(50% - 480px));font-size:14px}header b{margin-right:auto;font-size:17px}header a{text-decoration:none;color:var(--mut)}header a:hover,header b a{color:var(--fg)}
+.hero{text-align:center;padding:40px 0}.hero h1{font-size:clamp(32px,6vw,54px);max-width:720px;margin:0 auto 20px}.hero p{max-width:560px;margin:auto;color:var(--mut);font-size:18px}
+#video video{width:100%;height:100%}#play{height:100%;margin:0;border:0;border-radius:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:var(--card);color:var(--fg)}#play:hover{background:var(--bg)}
+#play i{width:72px;height:72px;border-radius:50%;background:#171717;color:#fff;display:grid;place-items:center;font-style:normal;font-size:24px;transition:transform .2s}#play:hover i{transform:scale(1.06)}
+.center{text-align:center;margin:32px 0 48px}.plans{display:grid;gap:20px;scroll-margin-top:20px}@media(min-width:760px){.plans{grid-template-columns:repeat(3,1fr)}}
+.plan{display:flex;flex-direction:column;padding:28px}.plan.top{border:2px solid var(--fg)}.plan h2{margin:4px 0 8px}.plan ul{padding-left:18px;flex:1;font-size:15px}.price{font-size:30px;font-weight:700;letter-spacing:-.02em}section{margin-top:72px;scroll-margin-top:20px}
+.co{display:grid;gap:20px;align-items:start}.co form,.co aside,.co>div{min-width:0;padding:28px}.co>div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.co h1{font-size:28px}.co h2{margin:8px 0}.co h3{margin:24px 0 12px}.co ul{padding-left:18px}.total{font-size:22px;font-weight:700;border-top:1px solid var(--line);padding-top:16px;margin-bottom:8px}
+@media(max-width:819px){.co aside{order:-1}}@media(min-width:820px){.co:has(aside){grid-template-columns:1.25fr 1fr}.co aside{position:sticky;top:20px}}
+.co>div:only-child{max-width:480px;width:100%;margin:auto}.co form:only-child{max-width:520px;width:100%;margin:auto}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:420px){.two{grid-template-columns:1fr}.co form,.co aside{padding:20px}}
+.foot{display:flex;flex-wrap:wrap;gap:16px;border-top:1px solid var(--line);padding-top:24px;margin-top:64px;font-size:13px;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<nav><a href="#dashboard"><span aria-hidden="true">⌂</span>Dashboard</a><a href="#kurs"><span aria-hidden="true">▷</span>Mein Kurs</a><a href="#plan"><span aria-hidden="true">✓</span>Gründungsplan</a><a href="#vorlagen"><span aria-hidden="true">↓</span>Vorlagen</a><a href="#einstellungen"><span aria-hidden="true">⚙</span>Einstellungen</a></nav>
+<header><b><a href="#start">Startklar</a></b><a href="#ueber">Über uns</a><a href="#faq">FAQ</a><a href="#dashboard">Login</a></header>
+<main id="app"></main>
+<script>
+let S={done:{},check:{},text:{},les:{},last:''};
+try{Object.assign(S,JSON.parse(localStorage.getItem('startklar'))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem('startklar',JSON.stringify(S))}catch(e){}};
+// [Titel, [[Frage, Antwort]], Merksatz, [Quizfrage, richtig, falsch, falsch]]
+const M=[
+['Die Grundlagen',[
+['Was ist ein Gewerbe?','Eine selbstständige, auf Dauer angelegte Tätigkeit mit Gewinnabsicht, z. B. Onlineshop oder Gartenservice.'],
+['Was heißt selbstständig?','Du arbeitest auf eigene Rechnung, entscheidest selbst und trägst das Risiko.'],
+['Gewerbe oder Freiberuf?','Freie Berufe (z. B. künstlerisch, schriftstellerisch, unterrichtend) brauchen keine Gewerbeanmeldung, aber eine Meldung beim Finanzamt. Die Abgrenzung entscheidet der Einzelfall.'],
+['Ab welchem Alter?','§ 112 BGB nennt kein Mindestalter. Ob du 14 oder 17 bist: Das Gericht prüft deine Reife. In der Praxis wird es meist leichter, je älter und vorbereiteter du bist.'],
+['Was eignet sich?','Praxis-Tipp: Starte mit wenig Kapital und Risiko, etwa Design, Technikhilfe, Handgemachtes oder Gartenarbeit.']],
+'Ein Gewerbe ist selbstständig, dauerhaft und auf Gewinn ausgerichtet.',['Welches Mindestalter nennt § 112 BGB?','Keines','14 Jahre','16 Jahre']],
+['Rechtliche Voraussetzungen',[
+['§ 112 BGB (Gesetz)','Deine gesetzlichen Vertreter können dich mit Genehmigung des Familiengerichts zum selbstständigen Betrieb ermächtigen. Dann bist du für Geschäfte dieses Betriebs unbeschränkt geschäftsfähig.'],
+['Grenzen (Gesetz)','Geschäfte, für die auch deine Eltern das Gericht bräuchten (z. B. Kredite), sind nicht umfasst. Ein weiteres Gewerbe braucht in der Regel eine neue Genehmigung.'],
+['Rolle der Eltern','Alle gesetzlichen Vertreter müssen die Ermächtigung erteilen. Zurücknehmen lässt sie sich nur mit Genehmigung des Gerichts.'],
+['Was wird geprüft?','Vor allem Reife, Kenntnisse, Zuverlässigkeit und ob Schule und Entwicklung nicht leiden.'],
+['Deine Verantwortung','Verträge, Steuern, Schulden und Gesetze: Dafür stehst du selbst ein.'],
+['Jugend- und Datenschutz','Jugendschutz, Schulpflicht und DSGVO gelten weiter. Als Unternehmer musst du Kundendaten schützen.']],
+'Ohne Ermächtigung der Eltern und Genehmigung des Gerichts geht es nicht.',['Wer genehmigt die Ermächtigung?','Das Familiengericht','Das Gewerbeamt','Die Schule']],
+['Die Geschäftsidee',[
+['Idee finden','Liste Probleme auf, die du lösen kannst, und frage mindestens zehn mögliche Kunden.'],
+['Markt und Zielgruppe','Wer kauft? Was nutzt diese Person heute? Was verlangen andere?'],
+['Preis berechnen','(Monatliche Kosten + Wunschgewinn) ÷ verkaufbare Stunden = Mindeststundensatz. Rücklagen für Steuern nicht vergessen.'],
+['Businessplan','Idee, Kunden, Angebot, Wettbewerb, Marketing, Finanzen, Zeitplan neben der Schule. Die Vorlage findest du unter „Meine Gründung“.']],
+'Erst Kundschaft prüfen, dann Geld ausgeben.',['100 € Kosten, 200 € Wunschgewinn, 20 Stunden: Mindeststundensatz?','15 €','10 €','30 €']],
+['Weg zum Gewerbe',[
+['1. Vorbereiten','Mit den Eltern sprechen, Businessplan schreiben, IHK oder Handwerkskammer zur Beratung fragen. Manche Gewerbe brauchen zusätzliche Erlaubnisse.'],
+['2. Familiengericht','Antrag beim Amtsgericht (Familiengericht). Hilfreich: Lebenslauf, Zeugnisse, Businessplan, Stellungnahme der Schule. Frage dort, was verlangt wird. Du und deine Eltern werden angehört.'],
+['3. Gewerbeamt','Erst nach der Genehmigung: Anmeldung mit Ausweis, Formular und Gerichtsbeschluss. Gebühr je nach Gemeinde.'],
+['4. Danach','Meldung beim Finanzamt, Berufsgenossenschaft (binnen einer Woche), IHK- oder HWK-Mitgliedschaft. Krankenversicherung vorher klären.']],
+'Reihenfolge: Eltern, Gericht, Gewerbeamt, Finanzamt.',['Wann meldest du das Gewerbe an?','Nach der Genehmigung','Vor dem Antrag','Erst mit 18']],
+['Steuern und Finanzen',[
+['Steuernummer','Bekommst du nach dem „Fragebogen zur steuerlichen Erfassung“ über ELSTER. Er ist innerhalb eines Monats nach Start fällig.'],
+['USt-IdNr.','Kennnummer vor allem für Geschäfte innerhalb der EU.'],
+['Kleinunternehmer (§ 19 UStG)','Umsatzsteuerfrei, wenn der Vorjahresumsatz höchstens 25.000 € war und im laufenden Jahr 100.000 € nicht überschritten werden. Im Gründungsjahr gilt die Grenze von 25.000 €.'],
+['EÜR','Einnahmen minus Ausgaben = Gewinn. Alle Belege aufbewahren.'],
+['Rechnungen','Namen und Anschriften, Datum, Steuernummer oder USt-IdNr., fortlaufende Nummer, Leistung, Zeitpunkt, Betrag und Hinweis auf § 19. Für Kleinbeträge bis 250 € gelten Erleichterungen.'],
+['Pflichten','Je nach Gewinn und Fall: Einkommensteuer, Gewerbesteuer (Freibetrag 24.500 € für Einzelunternehmen) und Steuererklärungen.']],
+'Kleinunternehmer heißt nicht steuerfrei bei allen Steuern.',['Umsatzgrenze im Gründungsjahr?','25.000 €','100.000 €','50.000 €']],
+['Unternehmen aufbauen',[
+['Erste Kunden','Starte im Umfeld, bitte um Empfehlungen und sammle Feedback.'],
+['Website','Eine Seite mit Angebot, Preisen und Kontakt reicht. Impressum und Datenschutzerklärung nicht vergessen.'],
+['Marketing und Werbung','Zeige echte Arbeit, kennzeichne Werbung, teste Anzeigen mit festem Budget. Beachte Altersgrenzen der Plattformen.'],
+['Marke und Wachstum','Klarer Name (vorher Markenrechte prüfen), einheitlicher Auftritt. Wachse nur, wenn Schule und Zeit es zulassen.']],
+'Wenige zufriedene Kunden sind der beste Start.',['Was gehört auf eine geschäftliche Website?','Impressum','Zeugnis','Gerichtsbeschluss']]];
+const C=['Mit Eltern gesprochen','Businessplan fertig','Beratung bei IHK/HWK','Lebenslauf und Zeugnisse','Stellungnahme der Schule','Ermächtigung aller gesetzlichen Vertreter','Antrag beim Familiengericht','Genehmigung erhalten','Gewerbe angemeldet','Fragebogen zur steuerlichen Erfassung','Berufsgenossenschaft informiert'];
+const docs={'Antrag Familiengericht: Unterlagen':'Antrag der gesetzlichen Vertreter, Ermächtigung, Lebenslauf, Zeugnisse, Businessplan, Stellungnahme der Schule. Verbindlich ist, was dein Gericht verlangt.','Gewerbeanmeldung: Unterlagen':'Ausweis, Anmeldeformular, Beschluss des Familiengerichts, ggf. besondere Erlaubnisse.','Muster: Erklärung der Eltern':'Wir, [Namen, Anschrift], sind die gesetzlichen Vertreter von [Name, Geburtsdatum]. Wir ermächtigen unser Kind nach § 112 BGB zum selbstständigen Betrieb von [genaue Tätigkeit], vorbehaltlich der Genehmigung des Familiengerichts, die wir hiermit beantragen.\n[Ort, Datum, Unterschriften aller gesetzlichen Vertreter]'};
+const D=['Was ein Gewerbe ist und was zu dir passt.','Was das Gesetz von dir und deinen Eltern verlangt.','Von der Idee zum einfachen Plan.','In vier Schritten zur Anmeldung.','Die wichtigsten Regeln für dein Geld.','Kunden gewinnen und sichtbar werden.'];
+const $=document.getElementById('app'),E=v=>v.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const has=(i,k)=>S.done[i]||S.les[i+'-'+k];
+const cnt=i=>M[i][1].filter((x,k)=>has(i,k)).length;
+const full=i=>cnt(i)===M[i][1].length;
+const pct=()=>Math.round(M.reduce((a,m,i)=>a+cnt(i),0)/M.reduce((a,m)=>a+m[1].length,0)*100);
+const bar=p=>`<div class="bar"><i style="width:${p}%"></i></div>`;
+const fold=(q,a)=>`<details><summary>${q}</summary><p>${a}</p></details>`;
+const field=(k,l,r=3)=>`<label class="col">${l}<textarea rows="${r}" data-t="${k}">${E(S.text[k]||'')}</textarea></label>`;
+const box=j=>`<label><input type="checkbox" data-c="${j}" ${S.check[j]?'checked':''}> ${C[j]}</label>`;
+const note='<p class="mut">Allgemeine Infos (Stand Dezember 2026), keine Rechts- oder Steuerberatung. Das Familiengericht entscheidet im Einzelfall. Keine Garantie auf eine Gewerbeanmeldung.</p>';
+let dl=null;
+if(window.claude)claude.use('downloads').then(d=>{dl=d;if(location.hash==='#vorlagen')render()});
+const V=Object.entries(docs).concat([['Businessplan','']]);
+const bp=['Idee und Angebot','Zielgruppe und Wettbewerb','Preise und Kosten','Marketing','Zeit neben der Schule'];
+const body=j=>V[j][0]==='Businessplan'?bp.map((l,k)=>l+':\n'+(S.text['bp'+k]||'')).join('\n\n'):V[j][1];
+function resume(){
+ if(/^modul-\d-\d$/.test(S.last)){const [,a,b]=S.last.split('-').map(Number);if(M[a-1]&&!has(a-1,b-1))return S.last}
+ for(let i=0;i<M.length;i++)for(let k=0;k<M[i][1].length;k++)if(!has(i,k))return `modul-${i+1}-${k+1}`;
+ return 'plan'}
+function lesson(h){
+ const [,a,b]=h.split('-'),i=a-1,[t,s,z,q]=M[i];
+ let k=b?b-1:s.findIndex((x,j)=>!has(i,j));if(!s[k])k=0;
+ S.last=`modul-${i+1}-${k+1}`;save();
+ const end=k===s.length-1;
+ $.innerHTML=`<p class="mut"><a href="#kurs">Mein Kurs</a> / ${t}</p>${bar((k+1)/s.length*100)}<p class="mut">Lektion ${k+1} von ${s.length}</p><h1>${s[k][0]}</h1>${k?'':'<div class="video">▶ Video folgt</div>'}<div class="card">${s[k][1]}</div>${end?`<p><b>Merke:</b> ${z}</p><h2>${q[0]}</h2><div id="quiz"></div><p id="fb" role="status"></p>`:''}<button id="done">${has(i,k)?'Weiter':'Lektion abschließen'}</button>${k?`<a class="btn sec" href="#modul-${i+1}-${k}">Zurück</a>`:''}${has(i,k)?'<button class="sec" id="undo">Als offen markieren</button>':''}${i===1||i===3||i===4?note:''}`;
+ if(end)q.slice(1).map((x,j)=>[x,j]).sort(()=>Math.random()-.5).forEach(([x,j])=>{const e=document.createElement('button');e.className='q';e.textContent=x;e.onclick=()=>{e.classList.add(j?'no':'ok');document.getElementById('fb').textContent=j?'Versuch es noch einmal.':'Richtig!'};document.getElementById('quiz').append(e)});
+ document.getElementById('done').onclick=()=>{S.les[i+'-'+k]=true;save();location.hash=!end?`modul-${i+1}-${k+2}`:i<5?`modul-${i+2}-1`:'plan'};
+ const u=document.getElementById('undo');if(u)u.onclick=()=>{if(S.done[i]){s.forEach((x,j)=>S.les[i+'-'+j]=true);delete S.done[i]}delete S.les[i+'-'+k];save();render()};
+}
+// Eigenes Video: Dateiname oder data:-Adresse eintragen, z. B. 'video.mp4'
+const VIDEO='';
+// Nach dem Einrichten von Supabase ausfüllen (nur der öffentliche anon key!)
+const SB_URL='',SB_KEY='',STRIPE_PK='';
+// Anzeige in der Demo. Live gelten die Preise aus der Datenbank.
+const PREISE={starter:25,complete:50,premium:100};
+let sb=null,user=null,owned=0;
+const eur=id=>PREISE[id].toLocaleString('de-DE')+' €';
+const P={starter:['Starter','Der einfache Einstieg.',['Grundlagen der Selbstständigkeit','Rechtliche Voraussetzungen','Erste Schritte zur Gewerbeanmeldung','Einfacher Einstieg']],
+complete:['Complete','Alles für deine Gründung.',['Alle Inhalte aus Starter','Ausführlicher Gründungsprozess','Businessplan und Finanzplanung','Steuerliche Grundlagen','Dokumentenvorlagen']],
+premium:['Premium','Mit zusätzlicher Unterstützung.',['Alle Inhalte aus Complete','Zusätzliche Gründungsvorlagen','Erweiterte Anleitungen','Unterstützung beim Gründungsprozess']]};
+function landing(h){
+ $.innerHTML=`<div class="hero"><h1>Dein Weg zum eigenen Unternehmen beginnt hier.</h1><p>Lerne, wie du bereits unter 18 dein eigenes Gewerbe gründen kannst – Schritt für Schritt und verständlich erklärt.</p></div><div id="video"><button id="play" aria-label="Vorstellungsvideo abspielen"><i>▶</i><span id="vt">Startklar in kurz erklärt</span></button></div><p class="center">Finde den passenden Kurs für deinen Start.</p><div class="plans" id="kurse">${Object.entries(P).map(([id,[n,d,l]])=>`<div class="plan${id==='complete'?' top':''}"><small>${id==='complete'?'Beliebteste Wahl':'&nbsp;'}</small><h2>${n}</h2><p class="mut">${d}</p><div class="price">${eur(id)}</div><small>einmalig</small><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${id==='complete'?'':' sec'}" href="#checkout-${id}">${n} wählen</a></div>`).join('')}</div>
+<section id="ueber"><h2>Über uns</h2><p>Startklar erklärt jungen Menschen verständlich, wie Gründen unter 18 funktioniert.</p></section>
+<section id="faq"><h2>FAQ</h2>${fold('Kann ich unter 18 gründen?','Ja, mit Ermächtigung deiner gesetzlichen Vertreter und Genehmigung des Familiengerichts (§ 112 BGB).')}${fold('Ist die Genehmigung mit dem Kurs sicher?','Nein. Das Gericht entscheidet im Einzelfall.')}${fold('Kann ich selbst kaufen?','Unter 18 bestellt ein Elternteil für dich.')}</section><section>${note}</section>`;
+ document.getElementById('play').onclick=()=>{if(!VIDEO){document.getElementById('vt').textContent='Das Video folgt bald.';return}const v=document.createElement('video');v.src=VIDEO;v.controls=v.autoplay=v.playsInline=true;document.getElementById('video').replaceChildren(v)};
+ if(h!=='start')setTimeout(()=>document.getElementById(h).scrollIntoView());
+}
+const val=i=>document.getElementById(i).value.trim(),say=t=>document.getElementById('fb').textContent=t;
+const inp=(i,l,t,ac)=>`<label class="col">${l}<input id="${i}" type="${t}" autocomplete="${ac}" required></label>`;
+const foot='<div class="foot"><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a><a href="#agb">AGB</a><a href="#widerruf">Widerrufsbelehrung</a><a href="#widerrufen">Vertrag widerrufen</a></div>';
+const ext=src=>new Promise((ok,no)=>{const t=document.createElement('script');t.src=src;t.onload=ok;t.onerror=no;document.head.append(t)});
+function checkout(id){
+ const [n,d,l]=P[id],live=SB_URL&&STRIPE_PK.startsWith('pk_test_');
+ $.innerHTML=`<div class="co"><form id="f" novalidate><h1>Deine Bestellung</h1><p class="mut">Testmodus: Es wird kein echtes Geld abgebucht.</p>
+${inp('mail','E-Mail-Adresse (für deinen Kurszugang)','email','email')}<div class="two">${inp('fn','Vorname','text','given-name')}${inp('ln','Nachname','text','family-name')}</div>
+<h3>Zahlungsart</h3><div id="payment">${live?'Zahlungsarten werden geladen …':'<p class="mut">Kreditkarte, PayPal, Apple Pay und Google Pay erscheinen hier, sobald Stripe verbunden und die Zahlungsart verfügbar ist.</p>'}</div>
+<label><input type="checkbox" id="adult" required> Ich bin mindestens 18 und bestelle selbst. (Unter 18? Dann muss ein Elternteil bestellen.)</label>
+<label><input type="checkbox" id="waive" required> Ich verlange ausdrücklich, dass die digitalen Inhalte vor Ablauf der Widerrufsfrist bereitgestellt werden. Mir ist bekannt, dass mein Widerrufsrecht mit Beginn der Bereitstellung erlischt.</label>
+<p class="mut">Es gelten die <a href="#agb" target="_blank">AGB</a> und die <a href="#widerruf" target="_blank">Widerrufsbelehrung</a>.</p>
+<p><b>${n}: ${eur(id)} einmalig</b></p><button id="pay">Jetzt kostenpflichtig bestellen</button><p id="fb" role="status"></p><p class="mut">Zahlungsdaten gehen verschlüsselt direkt an Stripe. Mehr im <a href="#datenschutz" target="_blank">Datenschutz</a>.</p></form>
+<aside><small>Bestellübersicht</small><h2>Startklar ${n}</h2><p class="mut">${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>${id==='premium'?'<p class="mut">Die Premium-Extras sind noch in Vorbereitung.</p>':''}<p class="mut">Kursvideos folgen; die Lektionen gibt es als Text.</p><div class="flex total"><span>Gesamt</span><span>${eur(id)}</span></div><p class="mut">Einmalzahlung, kein Abo.</p></aside></div>${foot}`;
+ let stripe,els;
+ if(live)(async()=>{try{if(!window.Stripe)await ext('https://js.stripe.com/v3/');stripe=Stripe(STRIPE_PK);els=stripe.elements({mode:'payment',amount:Math.round(PREISE[id]*100),currency:'eur',locale:'de',appearance:{theme:'stripe',variables:{colorPrimary:'#171717',colorText:'#171717',colorBackground:'#ffffff',borderRadius:'12px'}}});const box=document.getElementById('payment');box.textContent='';els.create('payment').mount(box)}catch(e){say('Die Zahlung konnte nicht geladen werden. Bitte lade die Seite neu.')}})();
+ document.getElementById('f').onsubmit=async e=>{e.preventDefault();
+  if(!e.target.checkValidity())return say('Bitte fülle alle Felder aus und bestätige beide Häkchen.');
+  if(!els||!sb)return say('Demo: Die Zahlung ist noch nicht verbunden.');
+  const btn=document.getElementById('pay');btn.disabled=true;say('Zahlung wird verarbeitet …');
+  const fail=t=>{btn.disabled=false;say(t)},email=val('mail'),name=val('fn')+' '+val('ln');
+  const sub=await els.submit();if(sub.error)return fail(sub.error.message);
+  const {data,error}=await sb.functions.invoke('create-payment',{body:{course:id,email,name,adult:true,waive:true,expected:Math.round(PREISE[id]*100)}});
+  if(error||!data?.clientSecret)return fail('Bestellung nicht möglich. Bitte lade die Seite neu.');
+  const r=await stripe.confirmPayment({elements:els,clientSecret:data.clientSecret,confirmParams:{return_url:location.origin+location.pathname+'#erfolg',payment_method_data:{billing_details:{email,name}}}});
+  if(r.error)fail(r.error.message)};
+}
+function login(){$.innerHTML=`<div class="co"><div><h1>Login</h1>${inp('mail','E-Mail aus deiner Bestellung','email','email')}<button id="go">Anmeldelink senden</button><p id="fb" role="status"></p></div></div>${foot}`;
+ document.getElementById('go').onclick=async()=>{if(!sb)return say('Demo: Login ist noch nicht verbunden.');const {error}=await sb.auth.signInWithOtp({email:val('mail'),options:{shouldCreateUser:false,emailRedirectTo:location.origin+location.pathname}});say(error?'Das hat nicht geklappt. Prüfe die Adresse.':'Schau in dein Postfach.')}}
+const LEGAL={impressum:'Impressum',datenschutz:'Datenschutz',agb:'AGB',widerruf:'Widerrufsbelehrung'};
+function legal(h){$.innerHTML=`<h1>${LEGAL[h]}</h1><div class="card">Platzhalter: Dieser Text muss vor dem Verkauf rechtlich geprüft ergänzt werden.</div><a class="btn sec" href="#start">Zur Startseite</a>${foot}`}
+function withdraw(){$.innerHTML=`<div class="co"><form id="w"><h1>Vertrag widerrufen</h1>${inp('wn','Name','text','name')}${inp('mail','E-Mail für die Eingangsbestätigung','email','email')}${inp('wc','Kurs und Bestelldatum','text','off')}<button>Widerruf bestätigen</button><p id="fb" role="status"></p></form></div>${foot}`;
+ document.getElementById('w').onsubmit=async e=>{e.preventDefault();if(!sb)return say('Demo: Es wurde nichts übermittelt.');const {error}=await sb.functions.invoke('widerruf',{body:{name:val('wn'),email:val('mail'),details:val('wc')}});say(error?'Nicht übermittelt. Bitte versuche es erneut oder schreib uns.':'Dein Widerruf ist eingegangen.')}}
+async function load(){
+ const c=await sb.from('courses').select('*');c.data?.forEach(x=>{PREISE[x.id]=x.price_cents/100});
+ user=(await sb.auth.getSession()).data.session?.user||null;
+ if(user){const r=await sb.from('content').select('*');r.data?.forEach(x=>{if(x.key==='docs')Object.assign(docs,x.body);else{const i=+x.key;M[i]=x.body;M[i].open=true}});owned=r.data?.length||0;V.forEach(v=>{if(docs[v[0]])v[1]=docs[v[0]]})}
+ render();
+}
+if(SB_URL){const t=document.createElement('script');t.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js';t.onload=()=>{sb=supabase.createClient(SB_URL,SB_KEY,{auth:{flowType:'pkce'}});load()};document.head.append(t)}
+function render(){
+ const h=location.hash.slice(1)||'start',o=h.replace('angebot-',''),c=h.replace('checkout-',''),isC=h.startsWith('checkout-')&&Object.hasOwn(P,c);
+ if(h.startsWith('angebot-')){location.replace('#checkout-'+o);return}
+ const pub=isC||!!LEGAL[h]||['start','kurse','ueber','faq','erfolg','login','widerrufen'].includes(h);
+ document.body.classList.toggle('pub',pub);
+ document.querySelector('header').innerHTML='<b><a href="#start">Startklar</a></b>'+(isC?'<a href="#kurse">Kurs ändern</a>':`<a href="#ueber">Über uns</a><a href="#faq">FAQ</a><a href="#${SB_URL&&!user?'login':'dashboard'}">Login</a>`);
+ if(h==='erfolg'){$.innerHTML='<div class="hero"><h1>Danke!</h1><p>Sobald Stripe die Zahlung bestätigt, wird dein Kurs freigeschaltet. Melde dich dann mit deiner E-Mail an.</p></div><a class="btn" href="#login">Zum Login</a>';return}
+ if(pub){if(isC)checkout(c);else if(h==='login')login();else if(h==='widerrufen')withdraw();else if(LEGAL[h])legal(h);else{landing(h);$.insertAdjacentHTML('beforeend',foot)}return}
+ const lock=SB_URL&&((/^modul-[1-6]/.test(h)&&!M[h[6]-1].open)||(h==='vorlagen'&&!V[0][1]));
+ if(lock){$.innerHTML='<h1>Noch gesperrt</h1><p>Melde dich an oder wähle den passenden Kurs.</p><a class="btn" href="#login">Anmelden</a><a class="btn sec" href="#start">Kurse ansehen</a>';return}
+ const top=h.startsWith('modul')?'kurs':h;
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+top?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(/^modul-[1-6](-\d)?$/.test(h))lesson(h);
+ else if(h==='kurs')$.innerHTML='<h1>Mein Kurs</h1>'+M.map((m,i)=>`<a class="row" href="#modul-${i+1}"><div class="flex"><small>Modul ${i+1}</small><small>${full(i)?'● Abgeschlossen':cnt(i)?'◐ In Bearbeitung':'○ Offen'}</small></div><b>${m[0]}</b><div class="mut">${D[i]}</div>${bar(cnt(i)/m[1].length*100)}</a>`).join('');
+ else if(h==='plan')$.innerHTML=`<h1>Gründungsplan</h1><p class="mut">${C.filter((x,j)=>S.check[j]).length} von ${C.length} erledigt</p><div class="card">${C.map((x,j)=>box(j)).join('')}</div><h2>Businessplan</h2>${bp.map((l,j)=>field('bp'+j,l,2)).join('')}<h2>Notizen</h2>${field('note','Nur für dich',4)}`;
+ else if(h==='vorlagen'){$.innerHTML='<h1>Vorlagen</h1><p class="mut">Muster vor der Nutzung prüfen lassen.</p>'+V.map((v,j)=>`<details><summary>${v[0]}</summary><p>${E(body(j)).replace(/\n/g,'<br>')}</p><button data-d="${j}">${dl?'Herunterladen':'Text kopieren'}</button></details>`).join('')+'<p id="fb" role="status"></p>';
+  $.querySelectorAll('[data-d]').forEach(e=>e.onclick=async()=>{const j=+e.dataset.d;try{if(dl)await dl.save({filename:`vorlage-${j+1}.txt`,data:body(j)});else await navigator.clipboard.writeText(body(j));e.textContent=dl?'Gespeichert':'Kopiert'}catch(x){e.textContent='Nicht gespeichert. Noch einmal versuchen'}})}
+ else if(h==='einstellungen')$.innerHTML=`<h1>Einstellungen</h1><a class="row" href="#start">Kurse und Preise</a><a class="row" href="#start">Startseite</a>${fold('Datenschutz','Deine Eingaben bleiben in diesem Browser. Trage keine sensiblen Daten ein.')}${fold('Rechtlicher Hinweis',note)}<button class="sec" id="reset">Fortschritt und Eingaben löschen</button>`;
+ else if(h==='premium'){$.innerHTML='<h1>Premium</h1><p>Später: Videokurs, mehr Vorlagen, Businessplan-Generator, Gründungstipps.</p><button id="pay">Kauf simulieren</button><p id="fb" role="status">Demo: Es wird nichts bezahlt.</p>';document.getElementById('pay').onclick=()=>document.getElementById('fb').textContent='Demo erfolgreich. Nichts abgebucht.'}
+ else{const r=resume(),i=r==='plan'?5:r.split('-')[1]-1,open=C.map((x,j)=>j).filter(j=>!S.check[j]).slice(0,3);
+  $.innerHTML=`<h1>Hallo 👋</h1><p class="mut">Bereit, dein eigenes Unternehmen zu gründen?</p><div class="card"><div class="big">${pct()} %</div><div class="mut">abgeschlossen</div>${bar(pct())}<small>${r==='plan'?'Kurs geschafft':`Modul ${i+1}: ${M[i][0]}`}</small><a class="btn" href="#${r}">${r==='plan'?'Zum Gründungsplan':'Kurs fortsetzen'}</a></div><h2>Meine nächsten Schritte</h2><div class="card">${open.length?open.map(box).join(''):'Alles erledigt.'}</div>`}
+}
+$.addEventListener('change',e=>{const c=e.target.dataset.c;if(c){S.check[c]=e.target.checked;save();const y=scrollY;render();scrollTo(0,y)}});
+$.addEventListener('input',e=>{const t=e.target.dataset.t;if(t){S.text[t]=e.target.value;save()}});
+$.addEventListener('click',e=>{if(e.target.id!=='reset')return;if(!e.target.dataset.sure){e.target.dataset.sure=1;e.target.textContent='Wirklich löschen? Nochmal tippen';return}S={done:{},check:{},text:{},les:{},last:''};save();location.hash='dashboard'});
+onhashchange=()=>{render();scrollTo(0,0)};render();
+</script></body></html>
